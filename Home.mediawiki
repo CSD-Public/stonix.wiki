@@ -1,6 +1,7 @@
 # Welcome to the stonix wiki!
 
 == Rules Included in the Current Release ==
+
 ||= Rules                 =||= OS X =||= !Debian/Ubuntu =||= !RedHat/rpm =||= Solaris =||
 || !BlockSystemAccounts(45)             ||= ✔ =||= ✔ =||= ✔ =||= ✔ =||
 || !BootloaderPerms(146)             ||= NA =||= ✔ =||= ✔ =||= =||

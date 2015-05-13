@@ -34,7 +34,6 @@
 | DisableIPV6(123)                  | Y    | Y             | Y          |
 | DisableIRReceiver(202)            | Y    | N/A           | N/A        |
 | DisableMediaAutomaticActions(257) | Y    | N/A           | N/A        |
-
 | DisableNobodyAccess(71)           | N/A  | N/A           | N/A        |
 | DisablePasswordHints(171)         | Y    | N/A           | N/A        |
 | DisableRemoveableStorage(29)      |      | Y             | Y          |
